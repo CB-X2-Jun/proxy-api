@@ -46,11 +46,6 @@
       "quality": 4
     },
     {
-      "host": "129.97.50.72:443",
-      "country": "CA",
-      "quality": 4
-    },
-    {
       "host": "93.115.26.111:443",
       "country": "LT",
       "quality": 4
@@ -83,11 +78,6 @@
     {
       "host": "88.197.53.165:443",
       "country": "GR",
-      "quality": 4
-    },
-    {
-      "host": "134.1.7.9:443",
-      "country": "DE",
       "quality": 4
     },
     {
