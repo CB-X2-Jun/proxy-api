@@ -101,11 +101,6 @@
       "quality": 4
     },
     {
-      "host": "79.188.239.46:8443",
-      "country": "PL",
-      "quality": 4
-    },
-    {
       "host": "66.70.143.16:443",
       "country": "BR",
       "quality": 4
@@ -288,6 +283,11 @@
     {
       "host": "150.230.51.152:443",
       "country": "SA",
+      "quality": 4
+    },
+    {
+      "host": "173.249.37.45:5006",
+      "country": "FR",
       "quality": 4
     },
     {
