@@ -306,11 +306,6 @@
       "quality": 4
     },
     {
-      "host": "80.86.231.109:443",
-      "country": "AM",
-      "quality": 4
-    },
-    {
       "host": "120.138.21.80:443",
       "country": "NZ",
       "quality": 4
@@ -608,16 +603,6 @@
     {
       "host": "217.237.171.227:443",
       "country": "DE",
-      "quality": 4
-    },
-    {
-      "host": "85.154.90.122:443",
-      "country": "OM",
-      "quality": 4
-    },
-    {
-      "host": "74.208.250.147:8443",
-      "country": "US",
       "quality": 4
     },
     {
