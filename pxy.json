@@ -226,11 +226,6 @@
       "quality": 4
     },
     {
-      "host": "4.198.140.211:443",
-      "country": "AU",
-      "quality": 4
-    },
-    {
       "host": "77.221.136.60:8443",
       "country": "SE",
       "quality": 4
@@ -568,11 +563,6 @@
     {
       "host": "217.237.171.227:443",
       "country": "DE",
-      "quality": 4
-    },
-    {
-      "host": "162.251.67.243:443",
-      "country": "US",
       "quality": 4
     },
     {
