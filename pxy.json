@@ -536,6 +536,11 @@
       "quality": 4
     },
     {
+      "host": "85.154.90.122:443",
+      "country": "OM",
+      "quality": 4
+    },
+    {
       "host": "74.208.250.147:8443",
       "country": "US",
       "quality": 4
@@ -553,11 +558,6 @@
     {
       "host": "37.139.2.121:443",
       "country": "NL",
-      "quality": 4
-    },
-    {
-      "host": "18.175.113.211:443",
-      "country": "GB",
       "quality": 4
     }
   ]
