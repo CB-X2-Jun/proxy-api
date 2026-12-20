@@ -186,11 +186,6 @@
       "quality": 4
     },
     {
-      "host": "2.228.224.4:443",
-      "country": "IT",
-      "quality": 4
-    },
-    {
       "host": "129.151.121.143:443",
       "country": "CL",
       "quality": 4
@@ -258,6 +253,11 @@
     {
       "host": "95.153.31.66:9443",
       "country": "EE",
+      "quality": 4
+    },
+    {
+      "host": "173.249.37.45:5006",
+      "country": "FR",
       "quality": 4
     },
     {
