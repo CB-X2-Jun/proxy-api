@@ -81,6 +81,16 @@
       "quality": 4
     },
     {
+      "host": "210.19.96.163:443",
+      "country": "MY",
+      "quality": 4
+    },
+    {
+      "host": "79.188.239.46:8443",
+      "country": "PL",
+      "quality": 4
+    },
+    {
       "host": "66.70.143.16:443",
       "country": "BR",
       "quality": 4
@@ -133,6 +143,11 @@
     {
       "host": "213.96.140.33:443",
       "country": "ES",
+      "quality": 4
+    },
+    {
+      "host": "190.113.112.147:4443",
+      "country": "CR",
       "quality": 4
     },
     {
@@ -191,6 +206,11 @@
       "quality": 4
     },
     {
+      "host": "180.166.128.182:12011",
+      "country": "CN",
+      "quality": 4
+    },
+    {
       "host": "4.198.140.211:443",
       "country": "AU",
       "quality": 4
@@ -211,11 +231,6 @@
       "quality": 4
     },
     {
-      "host": "117.82.138.100:1080",
-      "country": "CN",
-      "quality": 4
-    },
-    {
       "host": "47.81.15.95:8800",
       "country": "TH",
       "quality": 4
@@ -233,6 +248,11 @@
     {
       "host": "95.153.31.66:9443",
       "country": "EE",
+      "quality": 4
+    },
+    {
+      "host": "173.249.37.45:5006",
+      "country": "FR",
       "quality": 4
     },
     {
@@ -298,6 +318,11 @@
     {
       "host": "79.127.149.1:443",
       "country": "NG",
+      "quality": 4
+    },
+    {
+      "host": "138.118.81.189:443",
+      "country": "CR",
       "quality": 4
     },
     {
@@ -441,11 +466,6 @@
       "quality": 4
     },
     {
-      "host": "83.172.143.53:4443",
-      "country": "FR",
-      "quality": 4
-    },
-    {
       "host": "69.161.223.200:8443",
       "country": "US",
       "quality": 4
@@ -486,11 +506,6 @@
       "quality": 4
     },
     {
-      "host": "74.208.250.147:8443",
-      "country": "US",
-      "quality": 4
-    },
-    {
       "host": "162.251.237.199:443",
       "country": "US",
       "quality": 4
@@ -498,6 +513,11 @@
     {
       "host": "207.204.54.92:8447",
       "country": "US",
+      "quality": 4
+    },
+    {
+      "host": "18.175.113.211:443",
+      "country": "GB",
       "quality": 4
     }
   ]
