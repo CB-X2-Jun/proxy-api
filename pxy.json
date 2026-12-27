@@ -121,6 +121,11 @@
       "quality": 4
     },
     {
+      "host": "81.180.222.73:443",
+      "country": "RO",
+      "quality": 4
+    },
+    {
       "host": "213.96.140.33:443",
       "country": "ES",
       "quality": 4
@@ -153,11 +158,6 @@
     {
       "host": "129.151.121.143:443",
       "country": "CL",
-      "quality": 4
-    },
-    {
-      "host": "5.178.98.214:443",
-      "country": "TR",
       "quality": 4
     },
     {
