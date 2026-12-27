@@ -46,6 +46,11 @@
       "quality": 4
     },
     {
+      "host": "79.188.239.41:8443",
+      "country": "PL",
+      "quality": 4
+    },
+    {
       "host": "193.77.81.97:443",
       "country": "SI",
       "quality": 4
@@ -101,6 +106,11 @@
       "quality": 4
     },
     {
+      "host": "141.148.230.225:443",
+      "country": "NL",
+      "quality": 4
+    },
+    {
       "host": "190.112.224.179:443",
       "country": "CW",
       "quality": 4
@@ -151,6 +161,11 @@
       "quality": 4
     },
     {
+      "host": "5.178.98.214:443",
+      "country": "TR",
+      "quality": 4
+    },
+    {
       "host": "212.200.119.174:443",
       "country": "RS",
       "quality": 4
@@ -186,18 +201,8 @@
       "quality": 4
     },
     {
-      "host": "66.70.170.84:443",
-      "country": "CA",
-      "quality": 4
-    },
-    {
       "host": "95.153.31.66:9443",
       "country": "EE",
-      "quality": 4
-    },
-    {
-      "host": "173.249.37.45:5006",
-      "country": "FR",
       "quality": 4
     },
     {
@@ -211,18 +216,8 @@
       "quality": 4
     },
     {
-      "host": "120.138.21.80:443",
-      "country": "NZ",
-      "quality": 4
-    },
-    {
       "host": "62.90.77.30:443",
       "country": "IL",
-      "quality": 4
-    },
-    {
-      "host": "168.167.220.27:443",
-      "country": "BW",
       "quality": 4
     },
     {
@@ -231,48 +226,13 @@
       "quality": 4
     },
     {
-      "host": "94.102.226.59:443",
-      "country": "ME",
-      "quality": 4
-    },
-    {
-      "host": "164.160.240.37:443",
-      "country": "GH",
-      "quality": 4
-    },
-    {
-      "host": "41.191.232.21:443",
-      "country": "ZW",
-      "quality": 4
-    },
-    {
       "host": "185.164.35.16:443",
       "country": "BA",
       "quality": 4
     },
     {
-      "host": "201.217.148.180:443",
-      "country": "UY",
-      "quality": 4
-    },
-    {
-      "host": "168.167.220.28:443",
-      "country": "BW",
-      "quality": 4
-    },
-    {
       "host": "79.127.149.1:443",
       "country": "NG",
-      "quality": 4
-    },
-    {
-      "host": "138.118.81.189:443",
-      "country": "CR",
-      "quality": 4
-    },
-    {
-      "host": "156.38.64.51:443",
-      "country": "TG",
       "quality": 4
     },
     {
@@ -371,6 +331,11 @@
       "quality": 4
     },
     {
+      "host": "41.77.155.141:443",
+      "country": "ZA",
+      "quality": 4
+    },
+    {
       "host": "193.201.185.155:443",
       "country": "HU",
       "quality": 4
@@ -428,16 +393,6 @@
     {
       "host": "129.205.246.123:443",
       "country": "BW",
-      "quality": 4
-    },
-    {
-      "host": "196.43.240.49:9443",
-      "country": "CG",
-      "quality": 4
-    },
-    {
-      "host": "162.251.67.243:443",
-      "country": "US",
       "quality": 4
     },
     {
