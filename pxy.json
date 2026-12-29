@@ -421,6 +421,11 @@
       "quality": 4
     },
     {
+      "host": "74.208.250.147:8443",
+      "country": "US",
+      "quality": 4
+    },
+    {
       "host": "162.251.237.199:443",
       "country": "US",
       "quality": 4
@@ -428,6 +433,11 @@
     {
       "host": "207.204.54.92:8447",
       "country": "US",
+      "quality": 4
+    },
+    {
+      "host": "18.175.113.211:443",
+      "country": "GB",
       "quality": 4
     }
   ]
